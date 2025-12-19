@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘力菲 - 个人网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">刘力菲</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#about" class="nav-link">关于我</a></li>
+                <li><a href="#skills" class="nav-link">技能分析</a></li>
+                <li><a href="#timeline" class="nav-link">求学经历</a></li>
+                <li><a href="#hobbies" class="nav-link">兴趣爱好</a></li>
+                <li><a href="#gallery" class="nav-link">照片墙</a></li>
+                <li><a href="#contact" class="nav-link">联系方式</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页部分 -->
+    <section id="home" class="section active">
+        <div class="container">
+            <div class="home-content">
+                <h1 class="home-title">你好，我是 <span class="highlight">刘力菲</span></h1>
+                <p class="home-subtitle">武汉理工大学 · 智能经济专业</p>
+                <p class="home-description">探索数据与智能的边界，用科技理解经济，用经济指导未来</p>
+                <div class="home-buttons">
+                    <a href="#about" class="btn btn-primary">了解更多</a>
+                    <a href="#contact" class="btn btn-secondary">联系我</a>
+                </div>
+            </div>
+            <div class="home-image">
+                <div class="floating-card">
+                    <div class="card-icon">📊</div>
+                    <p>数据分析</p>
+                </div>
+                <div class="floating-card delay-1">
+                    <div class="card-icon">🤖</div>
+                    <p>智能经济</p>
+                </div>
+                <div class="floating-card delay-2">
+                    <div class="card-icon">💡</div>
+                    <p>创新思维</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我部分 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">👤</div>
+                    <h3>基本信息</h3>
+                    <ul class="info-list">
+                        <li><strong>姓名：</strong>刘力菲</li>
+                        <li><strong>年龄：</strong>19岁</li>
+                        <li><strong>学校：</strong>武汉理工大学</li>
+                        <li><strong>专业：</strong>智能经济</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🎓</div>
+                    <h3>专业背景</h3>
+                    <p>智能经济专业融合了经济学、数据科学和人工智能技术，致力于培养具备数据分析能力、商业洞察力和创新思维的新时代经济人才。我在这里学习如何运用技术手段理解经济现象，用数据驱动决策。</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🌟</div>
+                    <h3>个人特质</h3>
+                    <p>热爱学习新技术，对数字经济、平台经济等新兴领域充满好奇。具备良好的逻辑思维能力和信息收集整理能力，善于将理论知识应用于实际问题分析。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能分析部分 -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">技能分析</h2>
+            <p class="section-subtitle">基于智能经济专业的核心能力</p>
+            <div class="skills-grid">
+                <div class="skill-card" onclick="openSkillDetail('data-analysis')">
+                    <div class="skill-icon">🐍</div>
+                    <h3>数据分析与经济建模</h3>
+                    <p>掌握 Python 编程基础，能够进行数据清洗、分析和可视化。熟练使用 Excel 进行数据处理和基础统计分析，具备经济建模的基本能力。</p>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Excel</span>
+                        <span class="tag">统计分析</span>
+                    </div>
+                    <div class="skill-view-btn">查看项目 →</div>
+                </div>
+                <div class="skill-card" onclick="openSkillDetail('ai-economics')">
+                    <div class="skill-icon">🤖</div>
+                    <h3>AI 在经济中的应用</h3>
+                    <p>理解人工智能技术在经济学与商业领域的应用场景，包括预测分析、智能推荐、自动化决策等，能够从经济角度评估 AI 技术的价值。</p>
+                    <div class="skill-tags">
+                        <span class="tag">AI应用</span>
+                        <span class="tag">商业智能</span>
+                    </div>
+                    <div class="skill-view-btn">查看项目 →</div>
+                </div>
+                <div class="skill-card" onclick="openSkillDetail('digital-economy')">
+                    <div class="skill-icon">🌐</div>
+                    <h3>数字经济与平台经济</h3>
+                    <p>熟悉数字经济的基本理论和发展趋势，了解平台经济的商业模式和运行机制，能够分析新兴经济形态的特点和影响。</p>
+                    <div class="skill-tags">
+                        <span class="tag">数字经济</span>
+                        <span class="tag">平台经济</span>
+                    </div>
+                    <div class="skill-view-btn">查看项目 →</div>
+                </div>
+                <div class="skill-card" onclick="openSkillDetail('business-analysis')">
+                    <div class="skill-icon">💼</div>
+                    <h3>商业分析与逻辑思维</h3>
+                    <p>具备良好的商业分析能力，能够运用逻辑思维分析复杂的经济问题，识别关键因素，提出合理的解决方案。</p>
+                    <div class="skill-tags">
+                        <span class="tag">商业分析</span>
+                        <span class="tag">逻辑思维</span>
+                    </div>
+                    <div class="skill-view-btn">查看项目 →</div>
+                </div>
+                <div class="skill-card" onclick="openSkillDetail('information-collection')">
+                    <div class="skill-icon">📚</div>
+                    <h3>信息收集与报告撰写</h3>
+                    <p>擅长信息收集、数据整理和报告撰写，能够从多个渠道获取信息，进行系统化整理，并以清晰的方式呈现分析结果。</p>
+                    <div class="skill-tags">
+                        <span class="tag">信息收集</span>
+                        <span class="tag">报告撰写</span>
+                    </div>
+                    <div class="skill-view-btn">查看项目 →</div>
+                </div>
+                <div class="skill-card" onclick="openSkillDetail('learning-ability')">
+                    <div class="skill-icon">🚀</div>
+                    <h3>学习能力</h3>
+                    <p>对新技术、新经济模式保持敏锐的观察力和强烈的学习兴趣，能够快速适应变化，持续更新知识结构。</p>
+                    <div class="skill-tags">
+                        <span class="tag">快速学习</span>
+                        <span class="tag">适应能力</span>
+                    </div>
+                    <div class="skill-view-btn">查看项目 →</div>
+                </div>
+            </div>
+            
+            <!-- 技能详情模态框 -->
+            <div class="skill-detail-modal" id="skillDetailModal">
+                <div class="skill-detail-content">
+                    <div class="skill-detail-header">
+                        <div class="skill-detail-title">
+                            <div class="skill-detail-icon" id="skillDetailIcon"></div>
+                            <h2 id="skillDetailTitle"></h2>
+                        </div>
+                        <button class="skill-detail-close" onclick="closeSkillDetail()">×</button>
+                    </div>
+                    
+                    <div class="skill-detail-body">
+                        <div class="skill-detail-description" id="skillDetailDescription"></div>
+                        
+                        <!-- 添加项目区域 -->
+                        <div class="skill-project-add-area">
+                            <h3>添加项目文件</h3>
+                            <div class="skill-project-form">
+                                <div class="form-group">
+                                    <label for="projectNameInput">项目名称：</label>
+                                    <input type="text" id="projectNameInput" placeholder="例如：数据分析报告、Python项目..." class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="projectDescInput">项目描述（可选）：</label>
+                                    <textarea id="projectDescInput" placeholder="简要描述项目内容..." class="form-textarea" rows="3"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label>上传文件：</label>
+                                    <div class="skill-project-upload-area" id="skillProjectUploadArea">
+                                        <div class="skill-project-upload-content">
+                                            <div class="skill-project-upload-icon">📎</div>
+                                            <p>点击选择或拖拽文件</p>
+                                            <p class="skill-project-upload-hint">支持图片、PDF、文档等（Ctrl+V粘贴图片）</p>
+                                            <input type="file" id="skillProjectFileInput" accept="image/*,.pdf,.doc,.docx,.txt" multiple style="display: none;">
+                                            <button type="button" class="btn btn-primary" id="selectFileBtn" onclick="return triggerFileSelect();">
+                                                选择文件
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-primary" onclick="addSkillProject()">添加项目</button>
+                                    <button type="button" class="btn btn-secondary" onclick="clearSkillProjectForm()">清空</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 项目列表 -->
+                        <div class="skill-projects-section">
+                            <h3>我的项目</h3>
+                            <div class="skill-projects-grid" id="skillProjectsGrid">
+                                <div class="skill-projects-empty" id="skillProjectsEmpty">
+                                    <p>📁 还没有项目文件，快来添加第一个吧！</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 求学经历时间轴部分 -->
+    <section id="timeline" class="section">
+        <div class="container">
+            <h2 class="section-title">求学经历</h2>
+            <p class="section-subtitle">成长的足迹，每一步都值得铭记</p>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- 时间轴项目 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2012 - 2018</div>
+                        <h3>宜昌市实验小学</h3>
+                        <p class="timeline-type">小学</p>
+                        <p class="timeline-description">在这里度过了美好的小学时光，培养了良好的学习习惯和基础素养，为后续的学习打下了坚实的基础。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2018 - 2021</div>
+                        <h3>宜昌市金东方初级中学</h3>
+                        <p class="timeline-type">初中</p>
+                        <p class="timeline-description">在初中的三年里，不仅学到了丰富的知识，更重要的是培养了独立思考和解决问题的能力，为高中学习做好了准备。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021 - 2024</div>
+                        <h3>宜昌市夷陵中学</h3>
+                        <p class="timeline-type">高中</p>
+                        <p class="timeline-description">高中阶段是成长的关键时期，在这里深化了各学科知识，培养了逻辑思维和批判性思考能力，为大学学习奠定了重要基础。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot active"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024 - 至今</div>
+                        <h3>武汉理工大学</h3>
+                        <p class="timeline-type">大学 · 智能经济专业</p>
+                        <p class="timeline-description">目前正在武汉理工大学学习智能经济专业，探索数据科学与经济学的交叉领域，致力于用技术手段理解经济现象，用数据驱动决策。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 兴趣爱好部分 -->
+    <section id="hobbies" class="section">
+        <div class="container">
+            <h2 class="section-title">兴趣爱好</h2>
+            <div class="hobbies-content">
+                <div class="hobby-card travel-card">
+                    <div class="hobby-image travel">✈️</div>
+                    <h3>旅游</h3>
+                    <p>喜欢探索不同的城市和文化，在旅途中感受世界的多样性。每一次旅行都是一次学习和成长的机会，让我对生活有更深刻的理解。</p>
+                    <button class="btn-view-photos" onclick="toggleTravelPhotos()">
+                        <span class="btn-text">查看旅游照片</span>
+                        <span class="btn-icon">📸</span>
+                    </button>
+                </div>
+                
+                <!-- 旅游照片展示区域 -->
+                <div class="travel-photos-section" id="travelPhotosSection" style="display: none;">
+                    <div class="travel-photos-header">
+                        <h3>我的旅游足迹</h3>
+                        <button class="btn-close-photos" onclick="toggleTravelPhotos()">×</button>
+                    </div>
+                    
+                    <!-- 上传区域 -->
+                    <div class="travel-upload-area" id="travelUploadArea">
+                        <div class="travel-upload-content">
+                            <div class="travel-upload-icon">📷</div>
+                            <p>添加旅游照片</p>
+                            <p class="travel-upload-hint">点击选择或拖拽照片，也可粘贴图片（Ctrl+V）</p>
+                            <input type="file" id="travelFileInput" accept="image/*" multiple style="display: none;">
+                            <button class="btn btn-primary" onclick="document.getElementById('travelFileInput').click()">
+                                选择照片
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- 照片网格 -->
+                    <div class="travel-photos-grid" id="travelPhotosGrid">
+                        <div class="travel-photos-empty" id="travelPhotosEmpty">
+                            <p>📸 还没有旅游照片，快来添加第一张吧！</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hobby-card anime-card">
+                    <div class="hobby-image anime">🎬</div>
+                    <h3>看动漫</h3>
+                    <p>动漫不仅是娱乐，更是艺术和文化的载体。通过观看不同类型的动漫作品，我能够接触到丰富的创意和思想，激发自己的想象力和创造力。</p>
+                    <button class="btn-view-photos" onclick="toggleAnimeCollection()">
+                        <span class="btn-text">查看我的动漫收藏</span>
+                        <span class="btn-icon">📚</span>
+                    </button>
+                </div>
+                
+                <!-- 动漫收藏展示区域 -->
+                <div class="anime-collection-section" id="animeCollectionSection" style="display: none;">
+                    <div class="anime-collection-header">
+                        <h3>我的动漫收藏</h3>
+                        <button class="btn-close-photos" onclick="toggleAnimeCollection()">×</button>
+                    </div>
+                    
+                    <!-- 添加动漫区域 -->
+                    <div class="anime-add-area" id="animeAddArea">
+                        <div class="anime-add-content">
+                            <h4>添加动漫</h4>
+                            <div class="anime-form">
+                                <div class="form-group">
+                                    <label for="animeTypeInput">动漫类型/名称：</label>
+                                    <input type="text" id="animeTypeInput" placeholder="例如：热血、治愈、科幻、进击的巨人..." class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label>上传图片：</label>
+                                    <div class="anime-upload-area" id="animeUploadArea">
+                                        <div class="anime-upload-content">
+                                            <div class="anime-upload-icon">📷</div>
+                                            <p>点击选择或拖拽图片</p>
+                                            <p class="anime-upload-hint">也可粘贴图片（Ctrl+V）</p>
+                                            <input type="file" id="animeFileInput" accept="image/*" style="display: none;">
+                                            <button type="button" class="btn btn-primary" onclick="document.getElementById('animeFileInput').click()">
+                                                选择图片
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-primary" onclick="addAnimeItem()">添加动漫</button>
+                                    <button type="button" class="btn btn-secondary" onclick="clearAnimeForm()">清空</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 动漫收藏网格 -->
+                    <div class="anime-collection-grid" id="animeCollectionGrid">
+                        <div class="anime-collection-empty" id="animeCollectionEmpty">
+                            <p>📚 还没有收藏动漫，快来添加第一个吧！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 照片墙部分 -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title">照片墙</h2>
+            <p class="section-subtitle">记录生活中的美好瞬间</p>
+            
+            <!-- 上传区域 -->
+            <div class="gallery-upload-area" id="uploadArea">
+                <div class="upload-content">
+                    <div class="upload-icon">📷</div>
+                    <h3>添加照片</h3>
+                    <p>点击选择照片，或直接粘贴图片（Ctrl+V）</p>
+                    <p class="upload-hint">支持拖拽文件到此处</p>
+                    <input type="file" id="fileInput" accept="image/*" multiple style="display: none;">
+                    <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                        选择照片
+                    </button>
+                </div>
+            </div>
+
+            <!-- 照片网格 -->
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-empty" id="galleryEmpty">
+                    <p>📸 还没有照片，快来添加第一张吧！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式部分 -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <p class="section-subtitle">欢迎与我交流学习、合作或讨论</p>
+            <div class="contact-content">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>邮箱</h3>
+                    <p><a href="mailto:lifeiliu68@gmail.com">lifeiliu68@gmail.com</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🏫</div>
+                    <h3>学校</h3>
+                    <p>武汉理工大学</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📖</div>
+                    <h3>专业</h3>
+                    <p>智能经济</p>
+                </div>
+            </div>
+            <div class="contact-message">
+                <p>如果你对我的专业领域感兴趣，或者有任何问题想要讨论，欢迎通过邮箱联系我。期待与你的交流！</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 刘力菲. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
